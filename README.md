@@ -78,5 +78,6 @@ Replace all placeholder content with your actual information.
 - Location: Kochi, Kerala, India
 
 ---
+##thank you :|
 
 *This portfolio is a personal project developed as part of my learning journey in web development.*
